@@ -3,7 +3,7 @@
 
 ## how to use
 ```bash
-chmod +x install-solar2d-debian&ubuntu.sh
-./install-solar2d-debian&ubuntu.sh
+chmod +x install-solar2d.sh
+./install-solar2d.sh
 ```
 
